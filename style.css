@@ -1,0 +1,78 @@
+body {
+    background: orange;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Qutilarni joylashtirish */
+.lie {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 200px;
+}
+
+/* Har bir box konteyneri */
+.box-div {
+    width: 150px;
+    height: 150px;
+}
+
+/* Ichidagi qora quti */
+#box,
+#bo,
+#bor {
+    width: 150px;
+    height: 150px;
+    border-radius: 9px;
+    background: #050505;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
+
+
+@media(max-width: 570px){
+    .box-div {
+    width: 100px;
+    height: 100px;
+}
+
+#box,
+#bo,
+#bor {
+    width: 100px;
+    height: 100px;
+}
+}
+
+@media(max-width: 470px){
+        .box-div {
+    width: 90px;
+    height: 30px;
+}
+
+#box,
+#bo,
+#bor {
+    width: 90px;
+    height: 90px;
+    font-size: 16px;
+}
+}
+
+@media(max-width: 350px){
+        .box-div {
+    width: 80px;
+    height: 80px;
+}
+
+#box,
+#bo,
+#bor {
+    width: 80px;
+    height: 80px;
+}
+}
